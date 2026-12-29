@@ -6,11 +6,13 @@ I've worked in IT for 19 years, the last eight in product. I have a **Master of 
 
 I like AI that acts, listens, sees and actually ships. I enjoy contributing to projects like that, sharing what I learn, and helping other people get started. Some of those ideas live at [beatechs.com](https://beatechs.com).
 
-**Things I've made**
+**What I've been working on lately**
 
 - [Small business intake agent](https://github.com/beatechs-llc/small-business-intake-agent): talks to a new customer first, and knows when to call a person. The README also shows what still fails.
 - [Agent skills](https://github.com/beatechs-llc/agent-skills): includes a coach that teaches you to write your own skill instead of writing it for you.
 - DiaLearn: my Georgia Tech project. It answers questions about type 2 diabetes from verified sources.
+
+That's not the whole list. I have plenty more going on in the background.
 
 **What I'm learning now**
 
@@ -21,6 +23,6 @@ I like AI that acts, listens, sees and actually ships. I enjoy contributing to p
 - I once blamed the model for a bad answer. The trace showed that my tool was broken.
 - My brother tried to trick DiaLearn by pretending his question was a scene from a Hollywood movie. It still said no.
 
-My father owned a small business, so I like building things that would have helped him.
+My father owned a small business, so I love helping small businesses too.
 
-I speak English and Turkish.
+I speak English and Turkish, and I've started learning Spanish.
