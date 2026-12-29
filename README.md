@@ -12,7 +12,7 @@ I like AI that acts, listens, sees and actually ships. I enjoy contributing to p
 - [Agent skills](https://github.com/beatechs-llc/agent-skills): includes a coach that teaches you to write your own skill instead of writing it for you.
 - DiaLearn: my Georgia Tech project. It answers questions about type 2 diabetes from verified sources.
 
-That's not the whole list. I have plenty more going on in the background.
+That's not the whole list. I'm curious by nature: I build things to find out how they work, put them on the shelf, and go looking for the next question.
 
 **What I'm learning now**
 
